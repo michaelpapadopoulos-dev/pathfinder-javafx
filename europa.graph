@@ -1,14 +1,30 @@
 file:europa.gif
-Norvik;112;287;Lindvik;337;183;Sundby;564;316;Sandvik;823;207;Ekhamn;275;416;Tallvik;637;96;Stenby;760;442
-Norvik;Lindvik;Ferry A;12
-Lindvik;Norvik;Ferry A;12
-Lindvik;Sundby;Ferry B;18
-Sundby;Lindvik;Ferry B;18
-Sundby;Sandvik;Ferry C;15
-Sandvik;Sundby;Ferry C;15
-Lindvik;Ekhamn;Ferry D;20
-Ekhamn;Lindvik;Ferry D;20
-Sundby;Tallvik;Ferry E;25
-Tallvik;Sundby;Ferry E;25
-Sundby;Stenby;Ferry F;14
-Stenby;Sundby;Ferry F;14
+Stockholm;649;64;Copenhagen;570;179;Berlin;588;272;Amsterdam;434;274;Brussels;421;319;Paris;378;374;Oslo;538;54;London;340;290;Madrid;217;603;Lisbon;85;626;Warsaw;727;267;Vilnius;788;181;Vienna;653;396;Rome;582;587;Bern;475;437
+Stockholm;Copenhagen;Rail 01;320
+Copenhagen;Stockholm;Rail 01;320
+Copenhagen;Berlin;Rail 02;420
+Berlin;Copenhagen;Rail 02;420
+Berlin;Amsterdam;Rail 03;340
+Amsterdam;Berlin;Rail 03;340
+Amsterdam;Brussels;Rail 04;115
+Brussels;Amsterdam;Rail 04;115
+Brussels;Paris;Rail 05;85
+Paris;Brussels;Rail 05;85
+Oslo;Stockholm;Rail 06;330
+Stockholm;Oslo;Rail 06;330
+Amsterdam;London;Rail 07;245
+London;Amsterdam;Rail 07;245
+Paris;Madrid;Rail 08;610
+Madrid;Paris;Rail 08;610
+Madrid;Lisbon;Rail 09;510
+Lisbon;Madrid;Rail 09;510
+Berlin;Warsaw;Rail 10;315
+Warsaw;Berlin;Rail 10;315
+Warsaw;Vilnius;Rail 11;500
+Vilnius;Warsaw;Rail 11;500
+Warsaw;Vienna;Rail 12;435
+Vienna;Warsaw;Rail 12;435
+Vienna;Rome;Rail 13;740
+Rome;Vienna;Rail 13;740
+Berlin;Bern;Rail 14;515
+Bern;Berlin;Rail 14;515
