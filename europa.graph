@@ -1,0 +1,14 @@
+file:europa.gif
+Norvik;112;287;Lindvik;337;183;Sundby;564;316;Sandvik;823;207;Ekhamn;275;416;Tallvik;637;96;Stenby;760;442
+Norvik;Lindvik;Ferry A;12
+Lindvik;Norvik;Ferry A;12
+Lindvik;Sundby;Ferry B;18
+Sundby;Lindvik;Ferry B;18
+Sundby;Sandvik;Ferry C;15
+Sandvik;Sundby;Ferry C;15
+Lindvik;Ekhamn;Ferry D;20
+Ekhamn;Lindvik;Ferry D;20
+Sundby;Tallvik;Ferry E;25
+Tallvik;Sundby;Ferry E;25
+Sundby;Stenby;Ferry F;14
+Stenby;Sundby;Ferry F;14
