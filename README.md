@@ -49,6 +49,4 @@ A recursive depth-first search (DFS) records each city's predecessor. PathFinder
 
 ## Project background
 
-Anders Rydberg and Michail Papadopoulos developed PathFinder together for Programming 2 at Stockholm University in spring 2022. The portfolio version adds a Maven setup, a European sample network, a map and documentation. The original Java source files are unchanged.
-
 The map uses [Natural Earth II with shaded relief and water](https://www.naturalearthdata.com/downloads/50m-raster-data/50m-natural-earth-2/) at 1:50 million. [City coordinates](https://geogra.org/en/geography-games/europe/capitals-of-europe) were projected onto the same European grid (EPSG:3035) and rounded to the nearest pixel. Keep `europa.gif` and `europa.graph` together: the graph stores pixel positions for this specific 960 × 688 map.
